@@ -1,5 +1,8 @@
 # lstypec - Know your USB-C Ports
-*Understanding USB-C ports, partners and cables* <br>
+*Understanding USB-C ports, partners and cables* 
+
+***
+
 *ACK: Jameson Thies , Benson Leung, Rajaram Regupathy*
 ## Introduction
 Legacy USB Linux utilities allow users to understand the capabilities and characteristics of successfully enumerated USB devices. There is no necessity to understand USB host capabilities in many legacy systems because the data path has fixed power or data roles. This changed with the introduction of USB Type-C (USB-C) & USB Power Delivery (USB PD) specifications. With USB PD, devices using USB-C connectors can effectively communicate with one another to negotiate power delivery and alternate mode entry. In this system of USB PD negotiation, the port, partner and cable all contribute to how the USB-C connection is used. This necessitates a new Linux utility to expose information about ports, partners and cables which impacts what types of connections between devices can be established.
